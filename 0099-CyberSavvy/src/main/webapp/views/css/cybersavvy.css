@@ -1,0 +1,126 @@
+/* === White Theme Styles for CyberSavvy === */
+
+body, html {
+  background-color: #ffffff;
+  color: #333333;
+  font-family: 'Orbitron', sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cyber-bg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.text-accent {
+  color: #a259ff;
+}
+
+.lead {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #555;
+}
+
+.btn-cyber {
+  background: #a259ff;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-cyber:hover {
+  background: #8a2be2;
+  transform: scale(1.05);
+}
+
+.card {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  max-width: 400px;
+  width: 100%;
+  margin: 40px auto;
+}
+
+.btn-purple {
+  background-color: #a259ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-purple:hover {
+  background-color: #8a2be2;
+}
+
+.text-purple {
+  color: #a259ff;
+}
+
+a {
+  color: #a259ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.form-label {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* === Full-width CyberSavvy Header === */
+.cyber-header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  color: #333333;
+  padding: 15px 30px;
+}
+
+.logo {
+  color: #a259ff;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.nav-links .nav-link {
+  color: #333333;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav-links .nav-link:hover {
+  color: #a259ff;
+}
